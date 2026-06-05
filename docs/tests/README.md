@@ -58,6 +58,6 @@ Les scripts de l'apprenant sont à créer dans un dossier `tests/` à la racine 
 |------|-------|--------------|
 | Comptable | comptable@compta.local | comptable123 |
 | Lecteur | lecteur@compta.local | lecteur123 |
-| Administrateur | admin@compta.local | admin123 |
+| Administrateur | admin@compta.local | Admin123.? |
 
 Vérifier la disponibilité du compte administrateur sur l'environnement cible.

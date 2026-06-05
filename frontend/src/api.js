@@ -1,6 +1,13 @@
-const API_URL =
-  import.meta.env.VITE_API_URL ||
-  (import.meta.env.PROD ? "/_/backend/api" : "/api");
+const envApiUrl = import.meta.env.VITE_API_URL;
+const isLocalApi =
+  typeof envApiUrl === "string" &&
+  (envApiUrl.includes("localhost") || envApiUrl.includes("127.0.0.1"));
+
+const API_URL = import.meta.env.PROD
+  ? envApiUrl && !isLocalApi
+    ? envApiUrl
+    : "/_/backend/api"
+  : envApiUrl || "/api";
 
 function getToken() {
   return localStorage.getItem("compta_token");
