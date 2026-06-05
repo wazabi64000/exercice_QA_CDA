@@ -1,3 +1,10 @@
+# Exercice 5 — Dépenses
+
+**Application de recette :** https://exercice-qa-cda.vercel.app/  
+**Documentation :** `documentation/Cahier_Recette.md` §7, scénarios CT-030 à CT-032
+
+---
+
 # Exercice 5 — Création de dépense
 
 ## Contexte métier

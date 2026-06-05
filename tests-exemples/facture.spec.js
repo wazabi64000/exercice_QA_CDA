@@ -1,10 +1,8 @@
 /**
  * EXEMPLE 3 — Création de facture
  *
- * Ce fichier est un MODÈLE à étudier.
- * Il montre : formulaire, remplissage, clic, validation du résultat
- *
- * Commande : npx playwright test tests-exemples/facture.spec.js
+ * MODÈLE à étudier — recette : https://exercice-qa-cda.vercel.app/
+ * Voir documentation/Matrice_Tests.md (CT-023) et Cahier_Recette.md §6.
  */
 import { test, expect } from "@playwright/test";
 

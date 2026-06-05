@@ -1,3 +1,10 @@
+# Exercices 6 et 7 — Rôles
+
+**Application de recette :** https://exercice-qa-cda.vercel.app/  
+**Documentation :** `documentation/Cahier_Recette.md` §4, §9, §10, scénarios CT-012 à CT-017
+
+---
+
 # Exercice 6 — Contrôle des rôles
 
 ## Contexte métier

@@ -148,8 +148,10 @@ vite.config.ts.timestamp-*
 /blob-report/
 /playwright/.cache/
 
-# Documentation locale (non versionnée)
-/docs/
+# Documentation locale (non versionnée), sauf cours versionné
+/docs/*
+!/docs/tests/
+!/docs/tests/**
 
 # Scripts de migration (exécution locale uniquement)
 /backend/scripts/migrate.js

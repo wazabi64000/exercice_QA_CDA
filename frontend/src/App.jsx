@@ -1,7 +1,9 @@
 import { Navigate, Route, Routes } from "react-router-dom";
 import { useAuth } from "./context/AuthContext.jsx";
 import Layout from "./components/Layout.jsx";
+import TopNavbar from "./components/TopNavbar.jsx";
 import LoginPage from "./pages/LoginPage.jsx";
+import CoursePage from "./pages/CoursePage.jsx";
 import DashboardPage from "./pages/DashboardPage.jsx";
 import InvoicesPage from "./pages/InvoicesPage.jsx";
 import ExpensesPage from "./pages/ExpensesPage.jsx";
@@ -29,31 +31,35 @@ function PrivateRoute({ children, roles }) {
 
 export default function App() {
   return (
-    <Routes>
-      <Route path="/login" element={<LoginPage />} />
-      <Route
-        path="/"
-        element={
-          <PrivateRoute>
-            <Layout />
-          </PrivateRoute>
-        }
-      >
-        <Route index element={<Navigate to="/dashboard" replace />} />
-        <Route path="dashboard" element={<DashboardPage />} />
-        <Route path="invoices" element={<InvoicesPage />} />
-        <Route path="expenses" element={<ExpensesPage />} />
-        <Route path="reports" element={<ReportsPage />} />
+    <div className="min-vh-100 bg-light">
+      <TopNavbar />
+      <Routes>
+        <Route path="/login" element={<LoginPage />} />
+        <Route path="/cours" element={<CoursePage />} />
         <Route
-          path="users"
+          path="/"
           element={
-            <PrivateRoute roles={["Administrateur"]}>
-              <UsersPage />
+            <PrivateRoute>
+              <Layout />
             </PrivateRoute>
           }
-        />
-      </Route>
-      <Route path="*" element={<Navigate to="/dashboard" replace />} />
-    </Routes>
+        >
+          <Route index element={<Navigate to="/dashboard" replace />} />
+          <Route path="dashboard" element={<DashboardPage />} />
+          <Route path="invoices" element={<InvoicesPage />} />
+          <Route path="expenses" element={<ExpensesPage />} />
+          <Route path="reports" element={<ReportsPage />} />
+          <Route
+            path="users"
+            element={
+              <PrivateRoute roles={["Administrateur"]}>
+                <UsersPage />
+              </PrivateRoute>
+            }
+          />
+        </Route>
+        <Route path="*" element={<Navigate to="/cours" replace />} />
+      </Routes>
+    </div>
   );
 }

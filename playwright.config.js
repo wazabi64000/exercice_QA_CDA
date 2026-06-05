@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from "@playwright/test";
 
+// Local : http://localhost:5180 | Recette Vercel : https://exercice-qa-cda.vercel.app
 const BASE_URL = process.env.BASE_URL || "http://localhost:5180";
 const HEADLESS = process.env.HEADLESS !== "false";
 
@@ -24,18 +25,21 @@ export default defineConfig({
     trace: "retain-on-failure",
   },
 
-  webServer: [
-    {
-      command: "npm run dev --prefix backend",
-      url: "http://localhost:3001/api/health",
-      reuseExistingServer: !process.env.CI,
-      timeout: 120_000,
-    },
-    {
-      command: "npm run dev --prefix frontend",
-      url: "http://localhost:5180",
-      reuseExistingServer: !process.env.CI,
-      timeout: 120_000,
-    },
-  ],
+  webServer:
+    BASE_URL.includes("vercel.app")
+      ? undefined
+      : [
+          {
+            command: "npm run dev --prefix backend",
+            url: "http://localhost:3001/api/health",
+            reuseExistingServer: !process.env.CI,
+            timeout: 120_000,
+          },
+          {
+            command: "npm run dev --prefix frontend",
+            url: "http://localhost:5180",
+            reuseExistingServer: !process.env.CI,
+            timeout: 120_000,
+          },
+        ],
 });

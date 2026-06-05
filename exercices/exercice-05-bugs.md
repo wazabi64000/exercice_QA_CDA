@@ -1,3 +1,10 @@
+# Exercice 10 — Bugs
+
+**Application de recette :** https://exercice-qa-cda.vercel.app/  
+**Documentation :** `documentation/Guide_Rapport_Bug.md`, scénario CT-021 (BUG-PEDAGO-10)
+
+---
+
 # Exercice 10 — Détecter un bug volontaire
 
 ## Contexte métier

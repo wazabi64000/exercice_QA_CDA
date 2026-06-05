@@ -1,3 +1,10 @@
+# Exercices 3, 4, 8 et 9 — Factures
+
+**Application de recette :** https://exercice-qa-cda.vercel.app/  
+**Documentation :** `documentation/Cahier_Recette.md` §6, scénarios CT-022 à CT-029
+
+---
+
 # Exercice 3 — Création de facture
 
 ## Contexte métier

@@ -1,10 +1,13 @@
 /**
  * EXEMPLE 1 — Connexion
  *
- * Ce fichier est un MODÈLE à étudier, pas à copier-coller tel quel.
- * Il montre : test(), expect(), goto(), getByRole(), getByLabel()
+ * MODÈLE à étudier — ne pas rendre tel quel comme exercice.
+ * Recette : https://exercice-qa-cda.vercel.app/
  *
- * Commande : npx playwright test tests-exemples/login.spec.js
+ * Local  : npx playwright test tests-exemples/login.spec.js
+ * Vercel : BASE_URL=https://exercice-qa-cda.vercel.app npx playwright test tests-exemples/login.spec.js
+ *
+ * Voir documentation/Matrice_Tests.md (CT-001, CT-002) et Guide_Assertions.md
  */
 import { test, expect } from "@playwright/test";
 

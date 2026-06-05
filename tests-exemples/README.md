@@ -1,6 +1,8 @@
 # Tests-exemples Playwright
 
-Ce dossier contient **3 modèles professionnels** à étudier.
+**Application de recette :** https://exercice-qa-cda.vercel.app/
+
+Ce dossier contient **3 modèles professionnels** à étudier — **pas de scripts complets à rendre**.
 
 ## Important
 
@@ -18,11 +20,21 @@ Ce dossier contient **3 modèles professionnels** à étudier.
 
 ## Exécuter un exemple (formateur)
 
+**Local** (démarre backend + frontend automatiquement) :
+
 ```bash
 npx playwright test tests-exemples/login.spec.js
-npx playwright test tests-exemples/dashboard.spec.js
-npx playwright test tests-exemples/facture.spec.js
 ```
+
+**Recette Vercel** (sans serveurs locaux) :
+
+```bash
+BASE_URL=https://exercice-qa-cda.vercel.app npx playwright test tests-exemples/login.spec.js
+```
+
+## Documentation fonctionnelle
+
+Cahier de recette, matrice de 44 scénarios, guides API et assertions : voir `documentation/`.
 
 ## Bonnes pratiques montrées
 

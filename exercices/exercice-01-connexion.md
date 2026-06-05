@@ -1,3 +1,10 @@
+# Exercices 1 et 2 — Connexion
+
+**Application de recette :** https://exercice-qa-cda.vercel.app/  
+**Documentation :** `documentation/Cahier_Recette.md`, `documentation/Matrice_Tests.md` (CT-001 à CT-005)
+
+---
+
 # Exercice 1 — Connexion invalide
 
 ## Contexte métier

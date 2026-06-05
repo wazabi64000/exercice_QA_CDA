@@ -1,10 +1,8 @@
 /**
- * EXEMPLE 2 — Tableau de bord
+ * EXEMPLE 2 — Tableau de bord et navigation
  *
- * Ce fichier est un MODÈLE à étudier.
- * Il montre : navigation, vérification de contenu, assertions de visibilité
- *
- * Commande : npx playwright test tests-exemples/dashboard.spec.js
+ * MODÈLE à étudier — recette : https://exercice-qa-cda.vercel.app/
+ * Voir documentation/Matrice_Tests.md (CT-018) — ne couvre pas BUG-PEDAGO-10 (CT-021).
  */
 import { test, expect } from "@playwright/test";
 

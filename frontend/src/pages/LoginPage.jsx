@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Navigate } from "react-router-dom";
+import { Link, Navigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext.jsx";
 
 export default function LoginPage() {
@@ -32,6 +32,11 @@ export default function LoginPage() {
             ComptaManager
           </h1>
           <p className="text-muted text-center mb-4">Connexion à l&apos;application</p>
+          <p className="text-center mb-4">
+            <Link to="/cours" data-testid="login-course-link">
+              Voir le cours Playwright
+            </Link>
+          </p>
 
           {error && (
             <div className="alert alert-danger" data-testid="login-error">
