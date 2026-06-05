@@ -78,6 +78,27 @@ Configuré dans `playwright.config.js` :
 - `video: "retain-on-failure"`
 - `trace: "retain-on-failure"`
 
+## Déploiement Vercel (Services)
+
+Le projet utilise **Vercel Services** via `vercel.json` à la racine :
+
+- **Frontend** (Vite) : `/`
+- **Backend** (Express) : `/_/backend` → API accessible sur `/_/backend/api/...`
+
+Dans le dashboard Vercel, réglez le **Framework Preset** sur **Services**, puis ajoutez les variables d'environnement du backend :
+
+| Variable | Exemple |
+|----------|---------|
+| `DB_HOST` | hôte MySQL (ex. AlwaysData) |
+| `DB_PORT` | `3306` |
+| `DB_USER` | utilisateur MySQL |
+| `DB_PASSWORD` | mot de passe |
+| `DB_NAME` | nom de la base |
+| `JWT_SECRET` | secret JWT |
+| `JWT_EXPIRES_IN` | `8h` |
+
+Vérifiez l'API : `https://votre-app.vercel.app/_/backend/api/health`
+
 ## Objectif pédagogique
 
 À la fin de la formation, l'apprenant sait :
