@@ -141,3 +141,16 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Documentation locale (non versionnée)
+/docs/
+
+# Scripts de migration (exécution locale uniquement)
+/backend/scripts/migrate.js
+/database/init.js

@@ -1,0 +1,26 @@
+{
+  "name": "comptamanager-qa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Projet pédagogique QA — ComptaManager + tests Playwright",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "db:init": "npm run db:init --prefix backend",
+    "db:migrate": "npm run db:migrate --prefix backend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently -n backend,frontend -c blue,green \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "concurrently": "^9.1.2"
+  }
+}

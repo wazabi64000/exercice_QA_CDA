@@ -1,0 +1,22 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: comptamanager-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: comptamanager
+      MYSQL_USER: compta
+      MYSQL_PASSWORD: compta
+    ports:
+      - "3309:3306"
+    volumes:
+      - comptamanager_mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-ucompta", "-pcompta"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  comptamanager_mysql_data:
